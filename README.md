@@ -18,5 +18,6 @@ Awesome list of DevSecOps Tools
 ### SIEM (Security Event Management)
 - [OSSIM](https://github.com/ossimlabs/ossim) - Free & Open Source Security Incident Event Management
 ### Secret Detection
+- [Soloknuckle](https://github.com/z99wE/soloknuckle) - Local production-hygiene gate for AI coding agents and CI: secrets/forbidden-pattern scanning, risky-command guard, lint/typecheck/test gates, and MCP server.
 
 ## Ressources
