@@ -18,5 +18,6 @@ Awesome list of DevSecOps Tools
 ### SIEM (Security Event Management)
 - [OSSIM](https://github.com/ossimlabs/ossim) - Free & Open Source Security Incident Event Management
 ### Secret Detection
+- [VibeLocked LeakCheck](https://vibelocked.com/leakcheck/) - Free read only scan of a live web app or public GitHub repo for exposed API keys, open Supabase tables and leaked files.
 
 ## Ressources
