@@ -15,6 +15,7 @@ Awesome list of DevSecOps Tools
 - [Security Code Scan](https://github.com/security-code-scan/security-code-scan) - finds flaws in .NET code.
 ### DAST (Dynamic Application Security Testing)
 - [Nuclei](https://github.com/projectdiscovery/nuclei) - Web security scanning framework with a large community database of security checks.
+- [NyxGuard](https://platform.nyxsynth.com/nyxguard) - Free live TLS and post-quantum readiness scanner that inspects domain X.509 certificate chains and cipher suites and exports standard CycloneDX 1.6 CBOM JSON.
 ### SIEM (Security Event Management)
 - [OSSIM](https://github.com/ossimlabs/ossim) - Free & Open Source Security Incident Event Management
 ### Secret Detection
